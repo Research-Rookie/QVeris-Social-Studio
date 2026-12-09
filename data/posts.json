@@ -1,5 +1,105 @@
 [
   {
+    "id": "api-reliability-arena-stock-quotes-2026-12-10",
+    "date": "2026-12-10",
+    "runDate": "2026-12-10",
+    "createdAt": "2026-12-09T21:28:29.864080+00:00",
+    "contentType": "API RELIABILITY ARENA",
+    "title": "API Reliability Arena: Live U.S. stock quotes",
+    "status": "ready",
+    "tweet": "Which API would an AI agent choose? ⚔️\n\nToday's task: Live U.S. stock quotes\n🏆 List Short Volume Data\n✅ 100.0% success | ⚡ 795ms | 🪙 1 credits\n\nQVeris compares routing signals before the call, so agents can choose with evidence.\nhttps://qveris.ai",
+    "image": "/posts/api_reliability_arena_stock-quotes_2026-12-10.png",
+    "dataSource": "QVeris Discover routing signals",
+    "dataUpdatedAt": "2026-12-09T21:28:26.855138+00:00",
+    "xPostId": null,
+    "primaryLabel": "Champion",
+    "primaryValue": "List Short Volume Data",
+    "secondaryLabel": "Route score",
+    "secondaryValue": "85.6",
+    "topSymbol": "API",
+    "topChangePct": 85.6,
+    "apiReliabilityArena": {
+      "updated_at": "2026-12-09T21:28:26.855138+00:00",
+      "date": "2026-12-10",
+      "run_timezone": "Asia/Shanghai",
+      "source": "QVeris Discover routing signals",
+      "title": "API Reliability Arena",
+      "scenario": {
+        "key": "stock-quotes",
+        "label": "Live U.S. stock quotes",
+        "task": "Retrieve the latest U.S. stock price, change, and volume",
+        "query": "real-time US stock quote API latest price change percent and volume"
+      },
+      "search_id": "15cda093-ca44-40ca-845b-8b624a288e32",
+      "result_count": 10,
+      "competitors": [
+        {
+          "tool_id": "massive_stocks.stocks.short_volume.list.v1.ab57f5a6",
+          "name": "List Short Volume Data",
+          "provider": "Massive Stocks REST API",
+          "success_rate": 1.0,
+          "latency_ms": 795.39,
+          "cost_credits": 1.0,
+          "cost_known": true,
+          "freshness": "Not stated",
+          "route_score": 85.6,
+          "metric_count": 3,
+          "expected_cost_text": "1",
+          "rank": 1
+        },
+        {
+          "tool_id": "finnhub_io_api.stock.quote",
+          "name": "Quote",
+          "provider": "Finnhub API (Market Data)",
+          "success_rate": 0.898496,
+          "latency_ms": 366.1,
+          "cost_credits": 1.0,
+          "cost_known": true,
+          "freshness": "Not stated",
+          "route_score": 84.4,
+          "metric_count": 3,
+          "expected_cost_text": "1",
+          "rank": 2
+        },
+        {
+          "tool_id": "eodhd.live_v2.us_quote_delayed.retrieve.v1.f0e13d45",
+          "name": "Retrieve Delayed US Stock Quotes (Live v2)",
+          "provider": "EODHD (Market Data)",
+          "success_rate": 0.978947,
+          "latency_ms": 759.81,
+          "cost_credits": 2.81,
+          "cost_known": true,
+          "freshness": "Not stated",
+          "route_score": 80.9,
+          "metric_count": 3,
+          "expected_cost_text": "2.81",
+          "rank": 3
+        }
+      ],
+      "champion": {
+        "tool_id": "massive_stocks.stocks.short_volume.list.v1.ab57f5a6",
+        "name": "List Short Volume Data",
+        "provider": "Massive Stocks REST API",
+        "success_rate": 1.0,
+        "latency_ms": 795.39,
+        "cost_credits": 1.0,
+        "cost_known": true,
+        "freshness": "Not stated",
+        "route_score": 85.6,
+        "metric_count": 3,
+        "expected_cost_text": "1",
+        "rank": 1
+      },
+      "takeaway": "QVeris ranks List Short Volume Data first for live u.s. stock quotes, led by 100.0% historical success.",
+      "methodology": {
+        "success_weight": 0.55,
+        "latency_weight": 0.25,
+        "cost_weight": 0.2,
+        "note": "Ranking uses QVeris historical routing signals; it is not a live load test."
+      }
+    }
+  },
+  {
     "id": "api-reliability-arena-crypto-markets-2026-12-09",
     "date": "2026-12-09",
     "runDate": "2026-12-09",
