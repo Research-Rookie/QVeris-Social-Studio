@@ -3,14 +3,14 @@
     "id": "api-reliability-arena-earnings-2026-12-17",
     "date": "2026-12-17",
     "runDate": "2026-12-17",
-    "createdAt": "2026-12-16T17:27:56.172033+00:00",
+    "createdAt": "2026-12-17T13:35:48.202190+00:00",
     "contentType": "API RELIABILITY ARENA",
     "title": "API Reliability Arena: Company earnings results",
     "status": "ready",
     "tweet": "Which API would an AI agent choose? ⚔️\n\nToday's task: Company earnings results\n🏆 Global Company EPS Surprises\n✅ 100.0% success | ⚡ 319ms | 🪙 1 credits\n\nQVeris compares routing signals before the call, so agents can choose with evidence.\nhttps://qveris.ai",
     "image": "/posts/api_reliability_arena_earnings_2026-12-17.png",
     "dataSource": "QVeris Discover routing signals",
-    "dataUpdatedAt": "2026-12-16T17:27:54.558276+00:00",
+    "dataUpdatedAt": "2026-12-17T13:35:46.563334+00:00",
     "xPostId": null,
     "primaryLabel": "Champion",
     "primaryValue": "Global Company EPS Surprises",
@@ -19,7 +19,7 @@
     "topSymbol": "API",
     "topChangePct": 90.6,
     "apiReliabilityArena": {
-      "updated_at": "2026-12-16T17:27:54.558276+00:00",
+      "updated_at": "2026-12-17T13:35:46.563334+00:00",
       "date": "2026-12-17",
       "run_timezone": "Asia/Shanghai",
       "source": "QVeris Discover routing signals",
@@ -30,7 +30,7 @@
         "task": "Retrieve reported EPS, estimated EPS, and earnings surprise",
         "query": "company earnings results API actual EPS estimated EPS surprise reported date"
       },
-      "search_id": "de5b4fb6-01c6-4254-9f80-0e026b8fef80",
+      "search_id": "29c903ee-0355-4cc7-9fed-6c87fef0b613",
       "result_count": 10,
       "competitors": [
         {
@@ -48,20 +48,6 @@
           "rank": 1
         },
         {
-          "tool_id": "finnhub.calendar.earnings.retrieve.v1.1552775d",
-          "name": "Earnings Calendar",
-          "provider": "Finnhub API (Market Data)",
-          "success_rate": 0.970149,
-          "latency_ms": 367.55,
-          "cost_credits": 1.0,
-          "cost_known": true,
-          "freshness": "Not stated",
-          "route_score": 88.3,
-          "metric_count": 3,
-          "expected_cost_text": "1",
-          "rank": 2
-        },
-        {
           "tool_id": "twelvedata.earnings.retrieve.v1.e3dcf5a7",
           "name": "Earnings",
           "provider": "Twelve Data API (Market Data)",
@@ -72,6 +58,20 @@
           "freshness": "Not stated",
           "route_score": 87.5,
           "metric_count": 3,
+          "expected_cost_text": "2.37",
+          "rank": 2
+        },
+        {
+          "tool_id": "twelvedata.earningscalendar.retrieve.v1.a51f4712",
+          "name": "Earnings calendar",
+          "provider": "Twelve Data API (Market Data)",
+          "success_rate": null,
+          "latency_ms": 320.1,
+          "cost_credits": 2.37,
+          "cost_known": true,
+          "freshness": "Not stated",
+          "route_score": 53.8,
+          "metric_count": 2,
           "expected_cost_text": "2.37",
           "rank": 3
         }
