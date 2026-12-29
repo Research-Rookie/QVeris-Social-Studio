@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:19:00.740759+00:00",
+  "updated_at": "2026-12-29T15:17:45.420996+00:00",
   "date": "2026-12-29",
   "run_timezone": "Asia/Shanghai",
   "source": "QVeris Discover routing signals",
@@ -10,11 +10,11 @@
     "task": "Retrieve crypto prices, market cap, and 24-hour volume",
     "query": "crypto market data API latest price market cap volume percent change"
   },
-  "search_id": "12c1c9e8-e52f-443f-99c0-2e749034d8b0",
+  "search_id": "fd05bc26-d44c-48a7-aa1e-d95fae307994",
   "result_count": 10,
   "competitors": [
     {
-      "tool_id": "coinmarketcap.cryptocurrency.listings.latest.retrieve.v2.251242d7",
+      "tool_id": "coinmarketcap.cryptocurrency.listings.latest.retrieve.v1.8dddc12f",
       "name": "Listings Latest",
       "provider": "CoinMarketCap Cryptocurrency API",
       "success_rate": null,
@@ -28,7 +28,7 @@
       "rank": 1
     },
     {
-      "tool_id": "coinmarketcap.cryptocurrency.listings.latest.retrieve.v1.8dddc12f",
+      "tool_id": "coinmarketcap.cryptocurrency.listings.latest.retrieve.v2.251242d7",
       "name": "Listings Latest",
       "provider": "CoinMarketCap Cryptocurrency API",
       "success_rate": null,
@@ -57,7 +57,7 @@
     }
   ],
   "champion": {
-    "tool_id": "coinmarketcap.cryptocurrency.listings.latest.retrieve.v2.251242d7",
+    "tool_id": "coinmarketcap.cryptocurrency.listings.latest.retrieve.v1.8dddc12f",
     "name": "Listings Latest",
     "provider": "CoinMarketCap Cryptocurrency API",
     "success_rate": null,
