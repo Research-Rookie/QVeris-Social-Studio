@@ -1,5 +1,105 @@
 [
   {
+    "id": "api-reliability-arena-financial-news-2026-12-31",
+    "date": "2026-12-31",
+    "runDate": "2026-12-31",
+    "createdAt": "2026-12-31T14:47:21.080627+00:00",
+    "contentType": "API RELIABILITY ARENA",
+    "title": "API Reliability Arena: Financial news signals",
+    "status": "ready",
+    "tweet": "Which API would an AI agent choose? ⚔️\n\nToday's task: Financial news signals\n🏆 Market News\n✅ 94.4% success | ⚡ 392ms | 🪙 1 credits\n\nQVeris compares routing signals before the call, so agents can choose with evidence.\nhttps://qveris.ai",
+    "image": "/posts/api_reliability_arena_financial-news_2026-12-31.png",
+    "dataSource": "QVeris Discover routing signals",
+    "dataUpdatedAt": "2026-12-31T14:47:19.589962+00:00",
+    "xPostId": null,
+    "primaryLabel": "Champion",
+    "primaryValue": "Market News",
+    "secondaryLabel": "Route score",
+    "secondaryValue": "86.6",
+    "topSymbol": "API",
+    "topChangePct": 86.6,
+    "apiReliabilityArena": {
+      "updated_at": "2026-12-31T14:47:19.589962+00:00",
+      "date": "2026-12-31",
+      "run_timezone": "Asia/Shanghai",
+      "source": "QVeris Discover routing signals",
+      "title": "API Reliability Arena",
+      "scenario": {
+        "key": "financial-news",
+        "label": "Financial news signals",
+        "task": "Retrieve current financial headlines, tickers, and sentiment",
+        "query": "financial news API latest headlines ticker sentiment source published time"
+      },
+      "search_id": "5b6c6d66-2a8b-448a-b793-222a2a31a270",
+      "result_count": 10,
+      "competitors": [
+        {
+          "tool_id": "finnhub.news.execute.v1",
+          "name": "Market News",
+          "provider": "Finnhub API (Market Data)",
+          "success_rate": 0.944444,
+          "latency_ms": 391.54,
+          "cost_credits": 1.0,
+          "cost_known": true,
+          "freshness": "Not stated",
+          "route_score": 86.6,
+          "metric_count": 3,
+          "expected_cost_text": "1",
+          "rank": 1
+        },
+        {
+          "tool_id": "qveris_finance.finance_news_aggregation_v1",
+          "name": "Finance News Aggregation",
+          "provider": "QVeris Finance",
+          "success_rate": 1.0,
+          "latency_ms": 1185.87,
+          "cost_credits": 1.0,
+          "cost_known": true,
+          "freshness": "Not stated",
+          "route_score": 83.1,
+          "metric_count": 3,
+          "expected_cost_text": "1",
+          "rank": 2
+        },
+        {
+          "tool_id": "eodhd.sentiments.retrieve.v1.c2c27d35",
+          "name": "Retrieve Sentiment Data",
+          "provider": "EODHD (Market Data)",
+          "success_rate": null,
+          "latency_ms": 1460.34,
+          "cost_credits": 2.81,
+          "cost_known": true,
+          "freshness": "Not stated",
+          "route_score": 44.9,
+          "metric_count": 2,
+          "expected_cost_text": "2.81",
+          "rank": 3
+        }
+      ],
+      "champion": {
+        "tool_id": "finnhub.news.execute.v1",
+        "name": "Market News",
+        "provider": "Finnhub API (Market Data)",
+        "success_rate": 0.944444,
+        "latency_ms": 391.54,
+        "cost_credits": 1.0,
+        "cost_known": true,
+        "freshness": "Not stated",
+        "route_score": 86.6,
+        "metric_count": 3,
+        "expected_cost_text": "1",
+        "rank": 1
+      },
+      "takeaway": "QVeris ranks Market News first for financial news signals, led by 94.4% historical success.",
+      "methodology": {
+        "success_weight": 0.55,
+        "latency_weight": 0.25,
+        "cost_weight": 0.2,
+        "note": "Ranking uses QVeris historical routing signals; it is not a live load test."
+      }
+    }
+  },
+  {
     "id": "api-reliability-arena-stock-quotes-2026-12-30",
     "date": "2026-12-30",
     "runDate": "2026-12-30",
