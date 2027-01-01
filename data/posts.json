@@ -1,5 +1,105 @@
 [
   {
+    "id": "api-reliability-arena-earnings-2027-01-01",
+    "date": "2027-01-01",
+    "runDate": "2027-01-01",
+    "createdAt": "2027-01-01T15:13:27.940148+00:00",
+    "contentType": "API RELIABILITY ARENA",
+    "title": "API Reliability Arena: Company earnings results",
+    "status": "ready",
+    "tweet": "Which API would an AI agent choose? ⚔️\n\nToday's task: Company earnings results\n🏆 Earnings Calendar\n✅ 100.0% success | ⚡ 502ms | 🪙 1 credits\n\nQVeris compares routing signals before the call, so agents can choose with evidence.\nhttps://qveris.ai",
+    "image": "/posts/api_reliability_arena_earnings_2027-01-01.png",
+    "dataSource": "QVeris Discover routing signals",
+    "dataUpdatedAt": "2027-01-01T15:13:26.447952+00:00",
+    "xPostId": null,
+    "primaryLabel": "Champion",
+    "primaryValue": "Earnings Calendar",
+    "secondaryLabel": "Route score",
+    "secondaryValue": "88.3",
+    "topSymbol": "API",
+    "topChangePct": 88.3,
+    "apiReliabilityArena": {
+      "updated_at": "2027-01-01T15:13:26.447952+00:00",
+      "date": "2027-01-01",
+      "run_timezone": "Asia/Shanghai",
+      "source": "QVeris Discover routing signals",
+      "title": "API Reliability Arena",
+      "scenario": {
+        "key": "earnings",
+        "label": "Company earnings results",
+        "task": "Retrieve reported EPS, estimated EPS, and earnings surprise",
+        "query": "company earnings results API actual EPS estimated EPS surprise reported date"
+      },
+      "search_id": "5dafbe77-e0df-4d09-aa0b-fc285eae218a",
+      "result_count": 10,
+      "competitors": [
+        {
+          "tool_id": "finnhub.calendar.earnings.retrieve.v1.1552775d",
+          "name": "Earnings Calendar",
+          "provider": "Finnhub API (Market Data)",
+          "success_rate": 1.0,
+          "latency_ms": 501.66,
+          "cost_credits": 1.0,
+          "cost_known": true,
+          "freshness": "Not stated",
+          "route_score": 88.3,
+          "metric_count": 3,
+          "expected_cost_text": "1",
+          "rank": 1
+        },
+        {
+          "tool_id": "financialmodelingprep.stable.employeecount.retrieve.v1.2d8c7388",
+          "name": "Company Employee Count",
+          "provider": "Financial Modeling Prep (Market Data)",
+          "success_rate": 1.0,
+          "latency_ms": 1085.49,
+          "cost_credits": 24.2,
+          "cost_known": true,
+          "freshness": "Not stated",
+          "route_score": 70.4,
+          "metric_count": 3,
+          "expected_cost_text": "24.2",
+          "rank": 2
+        },
+        {
+          "tool_id": "finnhub.stock.earnings.retrieve.v1",
+          "name": "Earnings Surprises",
+          "provider": "Finnhub API (Market Data)",
+          "success_rate": null,
+          "latency_ms": 320.32,
+          "cost_credits": 1.0,
+          "cost_known": true,
+          "freshness": "Not stated",
+          "route_score": 56.7,
+          "metric_count": 2,
+          "expected_cost_text": "1",
+          "rank": 3
+        }
+      ],
+      "champion": {
+        "tool_id": "finnhub.calendar.earnings.retrieve.v1.1552775d",
+        "name": "Earnings Calendar",
+        "provider": "Finnhub API (Market Data)",
+        "success_rate": 1.0,
+        "latency_ms": 501.66,
+        "cost_credits": 1.0,
+        "cost_known": true,
+        "freshness": "Not stated",
+        "route_score": 88.3,
+        "metric_count": 3,
+        "expected_cost_text": "1",
+        "rank": 1
+      },
+      "takeaway": "QVeris ranks Earnings Calendar first for company earnings results, led by 100.0% historical success.",
+      "methodology": {
+        "success_weight": 0.55,
+        "latency_weight": 0.25,
+        "cost_weight": 0.2,
+        "note": "Ranking uses QVeris historical routing signals; it is not a live load test."
+      }
+    }
+  },
+  {
     "id": "api-reliability-arena-financial-news-2026-12-31",
     "date": "2026-12-31",
     "runDate": "2026-12-31",
